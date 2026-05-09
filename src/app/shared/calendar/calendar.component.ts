@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ResolveStart } from '@angular/router';
+
 import { CalendarOptions, EventInput } from '@fullcalendar/core';
 import dayGridPlugin from '@fullcalendar/daygrid';
 import interactionPlugin, { DateClickArg } from '@fullcalendar/interaction';
@@ -48,6 +48,6 @@ export class CalendarComponent {
 
   handleDateClick(arg: DateClickArg) {
     alert('Date sélectionnée: ' + arg.dateStr);
-    console.log(this.calendarOptions);
+
   }
 }
