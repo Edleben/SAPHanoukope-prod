@@ -7,7 +7,7 @@
         <h1 class="home-banner-title">Accueil</h1>
         <div class="home-banner-divider"></div>
         <p class="home-banner-subtitle">Bienvenue sur le Site Internet de Notre Paroisse!</p>
-        <a href="#" class="btn btn-modern btn-modern-accent mt-3">Découvrir Notre Paroisse</a>
+        <a [routerLink]="['/about-us']" class="btn btn-modern btn-modern-accent mt-3">Découvrir Notre Paroisse</a>
       </div>
     </div>
   </section>
@@ -121,9 +121,9 @@
               <div class="modern-calendar-header mb-3">
                 <h3 class="calendar-title">Calendrier des Événements</h3>
                 <div class="calendar-controls">
-                  <button class="btn-calendar-nav" id="prevMonth">◀️</button>
+                  <button class="btn-calendar-nav" id="prevMonth" aria-label="Mois précédent">◀️</button>
                   <span class="current-month" id="currentMonth">Novembre 2025</span>
-                  <button class="btn-calendar-nav" id="nextMonth">▶️</button>
+                  <button class="btn-calendar-nav" id="nextMonth" aria-label="Mois suivant">▶️</button>
                 </div>
               </div>
               <app-calendar></app-calendar>
@@ -176,14 +176,14 @@
         <!-- Pastor 1 -->
         <div class="col-lg-4 col-md-6 mb-3">
           <div class="pastor-card-modern h-100">
-            <img src="assets/images/hanoukope/logo.jpg" alt="Le P&egrave;re du jour" class="pastor-card-img">
+            <img src="assets/images/hanoukope/logo.jpg" alt="Le P&egrave;re du jour - Curé" class="pastor-card-img" loading="lazy">
             <div class="pastor-card-body">
               <h5 class="pastor-card-title">Le P&egrave;re du jour</h5>
               <span class="pastor-card-subtitle">Cur&eacute;</span>
               <p class="pastor-card-text">Un geste d'humilité : "S'ouvrir en vérité sur ses faiblesses fortifie l'âme."</p>
               <div class="social-icons-modern">
-                <a href="#" class="social-icon-modern">📘</a>
-                <a href="#" class="social-icon-modern">✉️</a>
+                <a href="#" class="social-icon-modern" aria-label="Facebook du Curé">📘</a>
+                <a href="#" class="social-icon-modern" aria-label="Email du Curé">✉️</a>
               </div>
             </div>
           </div>
@@ -192,14 +192,14 @@
         <!-- Pastor 2 -->
         <div class="col-lg-4 col-md-6 mb-3">
           <div class="pastor-card-modern h-100">
-            <img src="assets/images/hanoukope/logo.jpg" alt="Le P&egrave;re du jour" class="pastor-card-img">
+            <img src="assets/images/hanoukope/logo.jpg" alt="Le P&egrave;re du jour - Vicaire" class="pastor-card-img" loading="lazy">
             <div class="pastor-card-body">
               <h5 class="pastor-card-title">Le P&egrave;re du jour</h5>
               <span class="pastor-card-subtitle">Vicaire</span>
               <p class="pastor-card-text">Un geste d'humilité : "S'ouvrir en vérité sur ses faiblesses fortifie l'âme."</p>
               <div class="social-icons-modern">
-                <a href="#" class="social-icon-modern">📘</a>
-                <a href="#" class="social-icon-modern">✉️</a>
+                <a href="#" class="social-icon-modern" aria-label="Facebook du Vicaire">📘</a>
+                <a href="#" class="social-icon-modern" aria-label="Email du Vicaire">✉️</a>
               </div>
             </div>
           </div>
@@ -208,14 +208,14 @@
         <!-- Pastor 3 -->
         <div class="col-lg-4 col-md-6 mx-auto mb-3">
           <div class="pastor-card-modern h-100">
-            <img src="assets/images/hanoukope/logo.jpg" alt="Le P&egrave;re du jour" class="pastor-card-img">
+            <img src="assets/images/hanoukope/logo.jpg" alt="Le P&egrave;re du jour - Vicaire" class="pastor-card-img" loading="lazy">
             <div class="pastor-card-body">
               <h5 class="pastor-card-title">Le P&egrave;re du jour</h5>
               <span class="pastor-card-subtitle">Vicaire</span>
               <p class="pastor-card-text">Un pas vers le pardon divin : "Admettre ses erreurs ouvre la porte à la miséricorde."</p>
               <div class="social-icons-modern">
-                <a href="#" class="social-icon-modern">📘</a>
-                <a href="#" class="social-icon-modern">✉️</a>
+                <a href="#" class="social-icon-modern" aria-label="Facebook du Vicaire">📘</a>
+                <a href="#" class="social-icon-modern" aria-label="Email du Vicaire">✉️</a>
               </div>
             </div>
           </div>
