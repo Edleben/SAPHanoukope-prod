@@ -1,7 +1,7 @@
 /* You can add global styles to this file, and also import other style files */
 /*@import '../node_modules/bootstrap/dist/css/bootstrap.min.css'; */
-@import url('./assets/css/modern-theme.css');
-@import url('./app/shared/modern-components.css');
+@import url('assets/css/modern-theme.css');
+@import url('app/shared/modern-components.css');
 
 /*!
  * Project_Name: Compass Starter
@@ -2361,4 +2361,25 @@ a:hover {
     padding: 8px 16px;
     font-size: 0.8rem;
   }
+}
+
+/* Global Accessibility Styles */
+.skip-to-content {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 9999;
+  transition: top 0.2s;
+}
+
+.skip-to-content:focus {
+  top: 0;
+}
+
+*:focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 2px;
 }

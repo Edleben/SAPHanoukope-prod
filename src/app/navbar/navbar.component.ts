@@ -8,6 +8,7 @@ import { filter } from 'rxjs/operators';
   styleUrl: './navbar.component.css'
 })
 export class NavbarComponent implements OnInit {
+  activeDropdown: number | null = null;
 
   constructor(private router: Router) { }
 
@@ -21,32 +22,15 @@ export class NavbarComponent implements OnInit {
   }
 
   closeDropdowns(): void {
-    // Close all dropdowns when navigating
-    const dropdowns = document.querySelectorAll('.dropdown-menu');
-    dropdowns.forEach(dropdown => {
-      dropdown.classList.remove('show');
-    });
-    
-    // Remove show class from parent dropdown items
-    const dropdownItems = document.querySelectorAll('.nav-item.dropdown');
-    dropdownItems.forEach(item => {
-      item.classList.remove('show');
-    });
+    this.activeDropdown = null;
   }
 
   toggleDropdown(event: Event, index: number): void {
     event.preventDefault();
-    const dropdown = document.querySelectorAll('.nav-item.dropdown')[index];
-    if (dropdown) {
-      dropdown.classList.toggle('show');
-      
-      // Close other dropdowns
-      const allDropdowns = document.querySelectorAll('.nav-item.dropdown');
-      allDropdowns.forEach((item, i) => {
-        if (i !== index) {
-          item.classList.remove('show');
-        }
-      });
+    if (this.activeDropdown === index) {
+      this.activeDropdown = null;
+    } else {
+      this.activeDropdown = index;
     }
   }
 }

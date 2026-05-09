@@ -8,12 +8,12 @@
       </button>
       <div class="collapse navbar-collapse navbar-collapse-modern" id="navbarNavDropdown">
         <ul class="navbar-nav navbar-nav-modern">
-          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" [class.show]="activeDropdown === 0">
             <a class="nav-link nav-link-modern dropdown-toggle" aria-current="page" [routerLink]="['/']"
-              (click)="toggleDropdown($event, 0)">
+              (click)="toggleDropdown($event, 0)" [attr.aria-expanded]="activeDropdown === 0">
               Notre Paroisse
             </a>
-            <ul class="dropdown-menu dropdown-menu-modern">
+            <ul class="dropdown-menu dropdown-menu-modern" [class.show]="activeDropdown === 0">
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page" [routerLink]="['/home']">Accueil</a></li>
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page" [routerLink]="['/about-us']">&Agrave; propos</a></li>
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
@@ -22,12 +22,12 @@
                   [routerLink]="['/ministries-and-associations']">Associations et Congr&eacute;gation</a></li>
             </ul>
           </li>
-          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active">
+          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active" [class.show]="activeDropdown === 1">
             <a class="nav-link nav-link-modern dropdown-toggle" aria-current="page"
-              [routerLink]="['/liturgies-and-formation']" (click)="toggleDropdown($event, 1)">
+              [routerLink]="['/liturgies-and-formation']" (click)="toggleDropdown($event, 1)" [attr.aria-expanded]="activeDropdown === 1">
               Liturgies et Formations
             </a>
-            <ul class="dropdown-menu dropdown-menu-modern">
+            <ul class="dropdown-menu dropdown-menu-modern" [class.show]="activeDropdown === 1">
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
                   [routerLink]="['liturgies-and-formation/mass-schedule']">Programme des Messes</a></li>
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
@@ -38,12 +38,12 @@
                   [routerLink]="['liturgies-and-formation/prayer-requests']">Demande de Pri&egrave;res et de Messes</a></li>
             </ul>
           </li>
-          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active">
+          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active" [class.show]="activeDropdown === 2">
             <a class="nav-link nav-link-modern dropdown-toggle" aria-current="page"
-              [routerLink]="['/participation-et-engagement']" (click)="toggleDropdown($event, 2)">
+              [routerLink]="['/participation-et-engagement']" (click)="toggleDropdown($event, 2)" [attr.aria-expanded]="activeDropdown === 2">
               Participation et Engagement
             </a>
-            <ul class="dropdown-menu dropdown-menu-modern">
+            <ul class="dropdown-menu dropdown-menu-modern" [class.show]="activeDropdown === 2">
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
                   [routerLink]="['/participation-et-engagement/online-giving']">Dons et Charit&eacute;s</a></li>
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
@@ -54,12 +54,12 @@
                   [routerLink]="['/participation-et-engagement/admin']">Administrateurs</a></li>
             </ul>
           </li>
-          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active">
+          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active" [class.show]="activeDropdown === 3">
             <a class="nav-link nav-link-modern dropdown-toggle" aria-current="page"
-              [routerLink]="['/events-and-announcements']" (click)="toggleDropdown($event, 3)">
+              [routerLink]="['/events-and-announcements']" (click)="toggleDropdown($event, 3)" [attr.aria-expanded]="activeDropdown === 3">
               Annonces et Ev&eacute;nements
             </a>
-            <ul class="dropdown-menu dropdown-menu-modern">
+            <ul class="dropdown-menu dropdown-menu-modern" [class.show]="activeDropdown === 3">
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
                   [routerLink]="['/events-and-announcements/parish-events']">Activit&eacute;s</a></li>
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
@@ -70,12 +70,12 @@
                   [routerLink]="['/events-and-announcements/faq']">Foire Aux Questions</a></li>
             </ul>
           </li>
-          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active">
+          <li class="nav-item nav-item-modern dropdown" routerLinkActive="active" [class.show]="activeDropdown === 4">
             <a class="nav-link nav-link-modern dropdown-toggle" aria-current="page" [routerLink]="['/medias-and-resources']"
-              (click)="toggleDropdown($event, 4)">
+              (click)="toggleDropdown($event, 4)" [attr.aria-expanded]="activeDropdown === 4">
               M&eacute;dia et Ressources
             </a>
-            <ul class="dropdown-menu dropdown-menu-modern">
+            <ul class="dropdown-menu dropdown-menu-modern" [class.show]="activeDropdown === 4">
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
                   [routerLink]="['/medias-and-resources/photo-gallery']">Gallerie Photos</a></li>
               <li><a class="dropdown-item dropdown-item-modern" aria-current="page"
