@@ -2,7 +2,7 @@
 
 /* Hero Banner */
 .home-banner-modern {
-  background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.9)), url('assets/images/hanoukope/site-banner.png') center/cover no-repeat;
+  background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.9)), url('/assets/images/hanoukope/site-banner.png') center/cover no-repeat;
   height: 80vh;
   display: flex;
   align-items: center;
@@ -155,7 +155,7 @@
 /* Sermon Section */
 .sermon-section-modern {
   padding: 4rem 0;
-  background: linear-gradient(rgba(230, 184, 0, 0.1), rgba(230, 184, 0, 0.05)), url('assets/images/hanoukope/bible.jpeg') center/cover no-repeat;
+  background: linear-gradient(rgba(230, 184, 0, 0.1), rgba(230, 184, 0, 0.05)), url('/assets/images/hanoukope/bible.jpeg') center/cover no-repeat;
   position: relative;
 }
 

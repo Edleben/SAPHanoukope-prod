@@ -1,66 +1,46 @@
 <main id="mainWrapper">
-  <!-- Animated Section Header (at top, but animated) -->
-  <section class="section-header-modern banner-animated">
+  <!-- Section Header -->
+  <section class="section-header-modern">
     <div class="container">
       <h1>Participation et Engagement</h1>
-      <div class="header-divider-modern"></div>
-      <p>Impliquez-vous activement dans la vie de notre paroisse et contribuez à notre mission commune.</p>
+      <p>Impliquez-vous activement dans la vie de notre paroisse</p>
     </div>
   </section>
 
-  <!-- Main Content Area -->
-  <section class="content-section-modern pt-0">
+  <!-- Content Section -->
+  <section class="content-section-modern">
     <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="sub-component-container">
-            <router-outlet></router-outlet>
-          </div>
+      <div class="grid-modern">
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">💝</div>
+          <h3>Dons et Charités</h3>
+          <p>Soutenez financièrement les projets et initiatives de notre paroisse</p>
+          <a [routerLink]="['/participation-et-engagement/online-giving']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">🤝</div>
+          <h3>Volontariat et Opportunités</h3>
+          <p>Offrez votre temps et vos compétences pour servir la communauté</p>
+          <a [routerLink]="['/participation-et-engagement/volunteer-opportunities']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">🧑➕</div>
+          <h3>Enregistrez-Vous</h3>
+          <p>Rejoignez notre communauté paroissiale</p>
+          <a [routerLink]="['/participation-et-engagement/parish-registration']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">🛡️</div>
+          <h3>Administrateurs</h3>
+          <p>Espace réservé aux administrateurs de la paroisse</p>
+          <a [routerLink]="['/participation-et-engagement/admin']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Floating Drawer Menu (Right Side) -->
-  <div class="floating-drawer-menu">
-    <a [routerLink]="['/participation-et-engagement/online-giving']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0s; --card-accent: #e67e22;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">💝</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Dons</h3>
-        <p class="nav-card-text">Soutenez nos projets</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['/participation-et-engagement/volunteer-opportunities']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.1s; --card-accent: #f1c40f;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🤝</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Volontariat</h3>
-        <p class="nav-card-text">Offrez votre temps</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['/participation-et-engagement/parish-registration']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.2s; --card-accent: #3498db;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🧑➕</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">S'enregistrer</h3>
-        <p class="nav-card-text">Rejoignez-nous</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['/participation-et-engagement/admin']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.3s; --card-accent: #34495e;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🛡️</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Admin</h3>
-        <p class="nav-card-text">Espace réservé</p>
-      </div>
-    </a>
-  </div>
+  <router-outlet></router-outlet>
 </main>

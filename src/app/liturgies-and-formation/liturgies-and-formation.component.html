@@ -1,82 +1,65 @@
 <main class="mainWrapper">
-  <!-- Main Content Area (Sub-components take full width) -->
-  <section class="content-section-modern pb-0">
+  <!-- Section Header -->
+  <section class="section-header-modern">
     <div class="container">
-      <div class="row">
-        <div class="col-12">
-          <div class="sub-component-container">
-            <router-outlet></router-outlet>
-          </div>
-        </div>
-      </div>
+      <h1>Liturgies et Formations</h1>
+      <p>Se nourrir à temps et à contre-temps de la parole de Dieu</p>
     </div>
   </section>
 
-  <!-- Animated Banner Section (Moved to bottom) -->
-  <section class="content-section-modern pt-4 banner-animated">
+  <!-- Content Section -->
+  <section class="content-section-modern">
     <div class="container">
-      <div class="row">
+      <div class="row mb-5">
         <div class="col-12">
           <div class="card-layout-modern">
-            <div class="card-body-modern text-center p-5">
-              <img src="assets/images/hanoukope/rubrique-img/bibcrox.jpg" class="img-modern mb-4 img-fluid rounded shadow-sm" alt="Bible et croix - Liturgies et Formations" loading="lazy" style="max-height: 300px; object-fit: cover; width: 100%;">
-              <h2 class="card-title-modern mb-3">Horaires et services</h2>
-              <h6 class="text-modern-primary mb-4" style="font-size: 1.1rem; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+            <div class="card-body-modern text-center">
+              <img src="assets/images/hanoukope/rubrique-img/bibcrox.jpg" class="img-modern mb-4" alt="Bible et croix - Liturgies et Formations" loading="lazy">
+              <h2 class="card-title-modern">Horaires et services</h2>
+              <h6 class="text-modern-primary mb-3">
                 Se nourrir à temps et à contre-temps de la parole de Dieu et garder sa lampe allumée.
               </h6>
-              <div class="divider-modern mb-4" style="max-width: 100px; margin: 0 auto;"></div>
-              <p class="mb-4 text-muted">Découvrez nos enseignements et prédications pour nourrir votre foi.</p>
-              <div class="btn-group-modern justify-content-center gap-3">
-                <button type="button" class="btn btn-modern btn-modern-primary px-4">Suivre les enseignements</button>
-                <button type="button" class="btn btn-modern btn-modern-outline px-4">Tous les enseignements</button>
+              <p class="mb-4">Dernière Prédication</p>
+              <div class="btn-group-modern justify-content-center">
+                <button type="button" class="btn btn-modern btn-modern-primary">Suivre les enseignements</button>
+                <button type="button" class="btn btn-modern btn-modern-outline">Tous les enseignements</button>
               </div>
             </div>
           </div>
         </div>
       </div>
+
+      <div class="grid-modern">
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">⛪</div>
+          <h3>Programme des Messes</h3>
+          <p>Consultez nos horaires de messes quotidiennes et dominicales</p>
+          <a [routerLink]="['liturgies-and-formation/mass-schedule']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">✝️</div>
+          <h3>Les Sacrements</h3>
+          <p>En savoir plus sur les sacrements de l'Église</p>
+          <a [routerLink]="['liturgies-and-formation/sacraments']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">🎓</div>
+          <h3>Formation et Catéchèse</h3>
+          <p>Programmes de formation spirituelle et catéchèse</p>
+          <a [routerLink]="['liturgies-and-formation/educational-programs']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+
+        <div class="grid-item-modern text-center">
+          <div class="icon-modern">🙏</div>
+          <h3>Demande de Prières</h3>
+          <p>Soumettez vos intentions de prière et demandes de messes</p>
+          <a [routerLink]="['liturgies-and-formation/prayer-requests']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Floating Drawer Menu (Right Side) -->
-  <div class="floating-drawer-menu">
-    <a [routerLink]="['mass-schedule']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0s; --card-accent: #e6b800;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">⛪</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Messes</h3>
-        <p class="nav-card-text">Programme des messes</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['sacraments']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.1s; --card-accent: #3498db;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">✝️</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Sacrements</h3>
-        <p class="nav-card-text">En savoir plus</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['educational-programs']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.2s; --card-accent: #27ae60;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🎓</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Formation</h3>
-        <p class="nav-card-text">Catéchèse et cours</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['prayer-requests']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.3s; --card-accent: #9b59b6;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🙏</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Prières</h3>
-        <p class="nav-card-text">Demande de prières</p>
-      </div>
-    </a>
-  </div>
+  <router-outlet></router-outlet>
 </main>

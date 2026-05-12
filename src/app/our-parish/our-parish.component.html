@@ -1,21 +1,18 @@
 <main class="mainWrapper">
-
+  <!-- Section Header -->
+  <section class="section-header-modern">
+    <div class="container">
+      <h1>Notre Paroisse</h1>
+      <p>Découvrez notre communauté de foi, d'amour et de service</p>
+    </div>
+  </section>
 
   <!-- Content Section -->
   <section class="content-section-modern">
     <div class="container">
-      <!-- Main Content Area (Sub-components take full width) -->
-      <div class="row mt-2 mb-4">
-        <div class="col-12">
-          <div class="sub-component-container">
-            <router-outlet></router-outlet>
-          </div>
-        </div>
-      </div>
-
-      <div class="row mt-4">
-        <div class="col-lg-8 mb-4">
-          <div class="card-layout-modern h-100">
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="card-layout-modern">
             <div class="card-header-modern">
               <h2 class="card-title-modern">Actualités Paroissiales</h2>
             </div>
@@ -49,8 +46,8 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-4 mb-4">
-          <div class="card-layout-modern h-100">
+        <div class="col-lg-4">
+          <div class="card-layout-modern">
             <div class="card-header-modern">
               <h2 class="card-title-modern">Bienvenue</h2>
             </div>
@@ -62,49 +59,60 @@
           </div>
         </div>
       </div>
+
+      <!-- Navigation Cards -->
+      <div class="row mt-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="card-layout-modern">
+            <div class="card-body-modern text-center">
+              <div class="icon-modern">
+                <i class="fas fa-home"></i>
+              </div>
+              <h3 class="card-title-modern">Accueil</h3>
+              <p>Découvrez notre communauté et nos activités</p>
+              <a [routerLink]="['/home']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="card-layout-modern">
+            <div class="card-body-modern text-center">
+              <div class="icon-modern">
+                <i class="fas fa-info-circle"></i>
+              </div>
+              <h3 class="card-title-modern">A Propos</h3>
+              <p>En savoir plus sur notre histoire et nos valeurs</p>
+              <a [routerLink]="['/about-us']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="card-layout-modern">
+            <div class="card-body-modern text-center">
+              <div class="icon-modern">
+                <i class="fas fa-church"></i>
+              </div>
+              <h3 class="card-title-modern">Clergé & Conseil</h3>
+              <p>Rencontrez nos prêtres et notre conseil paroissial</p>
+              <a [routerLink]="['/clergy-and-parish-council']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="card-layout-modern">
+            <div class="card-body-modern text-center">
+              <div class="icon-modern">
+                <i class="fas fa-hands-helping"></i>
+              </div>
+              <h3 class="card-title-modern">Associations</h3>
+              <p>Découvrez nos groupes et ministères paroissiaux</p>
+              <a [routerLink]="['/ministries-and-associations']" class="btn btn-modern btn-modern-outline">Plus d'Info</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Floating Drawer Menu (Right Side) -->
-  <div class="floating-drawer-menu">
-    <a [routerLink]="['/home']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0s; --card-accent: #e6b800;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🏠</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Accueil</h3>
-        <p class="nav-card-text">Découvrez notre communauté</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['/about-us']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.1s; --card-accent: #3498db;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">📖</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">À Propos</h3>
-        <p class="nav-card-text">Notre histoire et nos valeurs</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['/clergy-and-parish-council']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.2s; --card-accent: #27ae60;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">⛪</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Clergé &amp; Conseil</h3>
-        <p class="nav-card-text">Rencontrez nos prêtres</p>
-      </div>
-    </a>
-
-    <a [routerLink]="['/ministries-and-associations']" class="nav-card-animated nav-card-drawer" style="--card-delay: 0.3s; --card-accent: #9b59b6;">
-      <div class="nav-card-icon-wrap">
-        <div class="nav-card-icon">🤝</div>
-      </div>
-      <div class="nav-card-content">
-        <h3 class="nav-card-title">Associations</h3>
-        <p class="nav-card-text">Découvrez nos groupes</p>
-      </div>
-    </a>
-  </div>
+  <router-outlet></router-outlet>
 </main>

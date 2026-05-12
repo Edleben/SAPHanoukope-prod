@@ -108,36 +108,25 @@
   </section>
 
   <!-- Events Section -->
-  <section class="events-section-modern py-5" style="background: linear-gradient(135deg, #1a2a3a 0%, #2c3e50 100%); position: relative; overflow: hidden;">
-    <!-- Subtle background pattern -->
-    <div class="events-bg-pattern"></div>
-    
-    <div class="container position-relative" style="z-index: 1;">
-      <div class="section-header text-center mb-5" style="animation: fadeInUp 0.8s ease-out both;">
-        <h2 class="section-title text-white" style="font-size: 2.5rem; letter-spacing: 1px;">Evènements à venir</h2>
-        <div class="title-divider-modern bg-accent-gold mx-auto mt-3 mb-3"></div>
-        <p class="section-subtitle text-light opacity-75" style="font-size: 1.1rem;">Restez informé de nos activités paroissiales et rejoignez-nous.</p>
+  <section class="events-section-modern py-4">
+    <div class="container">
+      <div class="section-header text-center mb-4">
+        <h2 class="section-title text-white">Evènements à venir</h2>
+        <p class="section-subtitle text-light">Restez informé de nos activités paroissiales</p>
       </div>
-      
       <div class="row">
-        <div class="col-lg-11 mx-auto">
-          <div class="events-card-modern shadow-lg" style="animation: fadeInUp 1s ease-out 0.2s both; background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; overflow: hidden;">
-            <div class="events-card-body p-0">
-              <div class="modern-calendar-container" style="background: white; border-radius: 0 0 20px 20px;">
-                <div class="modern-calendar-header p-4 d-flex align-items-center justify-content-between" style="background: #f8f9fa; border-bottom: 1px solid #eee;">
-                  <h3 class="calendar-title m-0" style="color: #2c3e50; font-size: 1.25rem; font-weight: 700;">
-                    <span style="color: #e6b800; margin-right: 10px;">📅</span> Calendrier Paroissial
-                  </h3>
-                  <div class="calendar-legend d-none d-md-flex gap-3">
-                    <span class="badge rounded-pill" style="background: #e6b800; color: #1a2a3a;">Messe</span>
-                    <span class="badge rounded-pill" style="background: #3498db; color: #fff;">Liturgie</span>
-                    <span class="badge rounded-pill" style="background: #2ecc71; color: #fff;">Rencontre</span>
-                  </div>
-                </div>
-                <div class="p-4">
-                  <app-calendar></app-calendar>
+        <div class="col-lg-10 mx-auto">
+          <div class="events-card-modern">
+            <div class="events-card-body">
+              <div class="modern-calendar-header mb-3">
+                <h3 class="calendar-title">Calendrier des Événements</h3>
+                <div class="calendar-controls">
+                  <button class="btn-calendar-nav" id="prevMonth" aria-label="Mois précédent">◀️</button>
+                  <span class="current-month" id="currentMonth">Novembre 2025</span>
+                  <button class="btn-calendar-nav" id="nextMonth" aria-label="Mois suivant">▶️</button>
                 </div>
               </div>
+              <app-calendar></app-calendar>
             </div>
           </div>
         </div>

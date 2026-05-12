@@ -1,136 +1,85 @@
 /* Modern Calendar Styles */
 .fc {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
 }
 
-/* Toolbar Styling */
 .fc .fc-toolbar {
   padding: 0.5rem 0;
-  margin-bottom: 1.5rem !important;
+  margin-bottom: 0.5rem;
 }
 
 .fc .fc-toolbar-title {
-  font-size: 1.4rem !important;
-  font-weight: 800 !important;
-  color: #1a2a3a !important;
-  text-transform: capitalize;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
 }
 
 .fc .fc-button {
-  padding: 0.5rem 1rem !important;
-  font-weight: 600 !important;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  font-size: 0.75rem !important;
-  background: #f1f3f5 !important;
-  color: #1a2a3a !important;
-  border: none !important;
-  border-radius: 8px !important;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.05) !important;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8rem;
+  background: #e9ecef;
+  color: #495057;
+  border: none;
+  border-radius: 4px;
+  transition: all 0.2s ease;
 }
 
 .fc .fc-button:hover {
-  background: #e6b800 !important;
-  color: #1a2a3a !important;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(230, 184, 0, 0.3) !important;
+  background: #e6b800;
+  color: #2c3e50;
 }
 
 .fc .fc-button-primary:not(:disabled).fc-button-active,
 .fc .fc-button-primary:not(:disabled):active {
-  background: #1a2a3a !important;
-  color: #fff !important;
+  background: #e6b800;
+  color: #2c3e50;
 }
 
-/* Day Grid Styling */
-.fc-theme-standard td, .fc-theme-standard th {
-  border: 1px solid #f1f3f5 !important;
-}
-
-.fc .fc-col-header-cell {
-  background: #f8f9fa;
-  padding: 12px 0 !important;
-}
-
-.fc .fc-col-header-cell-cushion {
-  color: #6c757d;
-  font-weight: 700;
-  text-transform: uppercase;
-  font-size: 0.75rem;
-  letter-spacing: 1px;
+.fc .fc-view-harness {
+  min-height: 300px;
 }
 
 .fc .fc-daygrid-day {
-  transition: background-color 0.3s ease;
-}
-
-.fc .fc-daygrid-day:hover {
-  background-color: #fffdf5 !important;
+  min-height: 2.5rem;
 }
 
 .fc .fc-daygrid-day-number {
-  padding: 10px !important;
-  font-weight: 600;
-  color: #495057;
-  transition: transform 0.2s ease;
+  font-size: 0.85rem;
+  padding: 0.2rem;
 }
 
-.fc .fc-daygrid-day:hover .fc-daygrid-day-number {
-  color: #e6b800;
-  transform: scale(1.1);
+.fc .fc-daygrid-event {
+  font-size: 0.75rem;
+  padding: 0.1rem 0.25rem;
+  margin: 0 0 0.1rem 0;
+  border-radius: 3px;
+  border: none;
 }
 
-/* Today highlight */
+.fc .fc-daygrid-event:hover {
+  background: #e6b800 !important;
+  color: #2c3e50 !important;
+}
+
+.fc-h-event {
+  background-color: #bc9054 !important;
+  border: 1px solid #53360e !important;
+}
+
 .fc .fc-daygrid-day.fc-day-today {
-  background-color: #fff9db !important;
+  background-color: rgb(228 220 209 / 86%) !important;
 }
 
 .fc .fc-daygrid-day.fc-day-today .fc-daygrid-day-number {
-  background: #e6b800;
-  color: #1a2a3a;
-  border-radius: 50%;
-  width: 30px;
-  height: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 5px;
+  font-weight: bold;
+  color: #2c3e50;
 }
 
-/* Event Styling */
-.fc-v-event, .fc-h-event {
-  border: none !important;
-  padding: 4px 8px !important;
-  border-radius: 6px !important;
-  font-weight: 600 !important;
-  font-size: 0.75rem !important;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
-  transition: all 0.3s ease !important;
-  cursor: pointer;
-  animation: scaleIn 0.4s ease-out both;
+a {
+  color: #905c18 !important;
 }
 
-@keyframes scaleIn {
-  from { opacity: 0; transform: scale(0.9); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-.fc-daygrid-event:hover {
-  transform: scale(1.05) translateY(-2px);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
-  z-index: 5;
-}
-
-/* Custom event categories colors will be handled in JS, 
-   but here are some defaults */
-.event-liturgy { background-color: #3498db !important; }
-.event-messe { background-color: #e6b800 !important; color: #1a2a3a !important; }
-.event-rencontre { background-color: #2ecc71 !important; }
-
-.fc-daygrid-more-link {
-  font-weight: 700 !important;
+a:hover {
   color: #e6b800 !important;
-  font-size: 0.7rem !important;
+  text-decoration: none;
 }
