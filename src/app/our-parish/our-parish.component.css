@@ -21,6 +21,8 @@
   padding: 0;
 }
 
+
+
 section.sermon-section {
     position: absolute;
     width: 100%;
@@ -122,7 +124,7 @@ h1 {
 .sermon-section .overlay {
     background: rgba(0, 0, 0, 0.5);
     /* Dark overlay for better readability */
-    background: ('/assets/images/hanoukope/h img1.jpg') no-repeat center center;
+    background: url('../../assets/images/hanoukope/hanoukope-img1.jpg') no-repeat center center;
     background-size: cover;
     padding: 50px;
     width: 80%;
@@ -207,7 +209,7 @@ h1 {
 
     /* prayer-request-section */
     .prayer-request-section {
-        background-image: ('./assets/images/hanoukope/h img1.jpg');
+        background-image: url('../../assets/images/hanoukope/hanoukope-img1.jpg');
         background-size: cover;
         background-repeat: no-repeat;
         background-position: center center;
